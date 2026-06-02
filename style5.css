@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Alatsi&family=Berkshire+Swash&family=Basic&family=Belgrano&family=Funnel+Display&family=Inter:wght@400;500;700&family=Itim&family=Kantumruy&family=Kaushan+Script&family=Play&family=Playfair+Display:wght@400;700&family=Poppins:wght@400;600&display=swap');
+
+/* --- LAYOUT UTAMA --- */
+.container {
+  width: 393px;
+  height: 852px;
+  position: relative;
+  background: #FFFDFD;
+  overflow: hidden;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Mekanisme Pindah Halaman Sederhana */
+.page {
+  display: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.page.active {
+  display: block;
+}
+
+/* --- NAVIGATION BAR GLOBAL --- */
+.navbar { width: 423px; height: 62px; left: -16px; top: -1px; position: absolute; background: white; border: 1px #D9D9D9 solid; z-index: 10; }
+.brand-logo { width: 111px; height: 17px; left: 5px; top: 20px; position: absolute; color: black; font-size: 14px; font-family: 'Inter', sans-serif; z-index: 11; }
+.nav-item { position: absolute; top: 20px; color: black; font-size: 14px; font-family: 'Inter', sans-serif; cursor: pointer; z-index: 11; transition: color 0.3s; }
+.nav-item:hover { color: #B3595A; }
+.nav-beranda { left: 125px; }
+.nav-produk { left: 195px; }
+.nav-tentang { left: 260px; }
+.nav-kontak { left: 330px; }
+
+.nav-line { width: 44px; height: 0px; top: 42px; position: absolute; border-top: 1px solid #B3595A; z-index: 11; transition: left 0.3s; }
+.line-beranda { left: 128px; }
+.line-produk { left: 198px; }
+.line-tentang { left: 265px; }
+.line-kontak { left: 332px; }
+
+/* --- STYLE CSS HALAMAN: BERANDA --- */
+.bg-pink-top { width: 407px; height: 239px; left: 0px; top: 51px; position: absolute; background: #FCEAEA; }
+.bg-pink-bottom { width: 407px; height: 562px; left: 0px; top: 290px; position: absolute; background: #FCEAEA; }
+.bg-white-products { width: 371px; height: 410px; left: 11px; top: 366px; position: absolute; background: #FFFDFD; }
+.divider-vertical { width: 2px; height: 27px; left: 161px; top: 406px; position: absolute; background: #D9D9D9; }
+.divider-line { width: 22.88px; height: 0px; left: 128.07px; top: 273.88px; position: absolute; transform: rotate(-90deg); transform-origin: top left; border-top: 1px solid rgba(0, 0, 0, 0.33); }
+.hero-title { width: 233px; height: 52px; left: 10px; top: 60px; position: absolute; color: #B3595A; font-size: 36px; font-family: 'Kaushan Script'; }
+.hero-subtitle { left: 15px; top: 112px; position: absolute; color: #0D0101; font-size: 18px; font-family: 'Kaushan Script'; }
+.hero-desc { left: 15px; top: 138px; position: absolute; color: black; font-size: 10px; font-family: 'Kantumruy'; }
+.btn-shop-bg { width: 88px; height: 30px; left: 15px; top: 192px; position: absolute; background: #E27878; border-radius: 500px; cursor: pointer; }
+.btn-shop-text { left: 25px; top: 195px; position: absolute; color: #FFFDFD; font-size: 15px; font-family: 'Basic'; cursor: pointer; }
+.hero-img-rotated { width: 179.58px; height: 150px; left: 229.14px; top: 47px; position: absolute; transform: rotate(16deg); transform-origin: top left; }
+.feature-bar { width: 393px; height: 44px; left: 0px; top: 241px; position: absolute; background: #EEEDED; font-family: 'Funnel Display'; font-size: 12px; }
+.feat-cepat { left: 8px; top: 13px; position: absolute; }
+.feat-premium { left: 142px; top: 14px; position: absolute; }
+.feat-aman { left: 274px; top: 14px; position: absolute; }
+.section-title { width: 126px; height: 52px; left: 128px; top: 292px; position: absolute; color: #B3595A; font-size: 36px; font-family: 'Kaushan Script'; }
+.decor-text { width: 80px; height: 19px; position: absolute; text-align: center; font-family: 'Belgrano'; font-size: 15px; }
+.decor-left { left: 75px; top: 338px; }
+.decor-right { left: 225px; top: 338px; }
+.decor-center-flower { left: 171px; top: 340px; position: absolute; font-family: 'Belgrano'; font-size: 15px; }
+
+/* Grid Produk Aturan Global */
+.prod-img { width: 103px; height: 139px; position: absolute; object-fit: cover; }
+.prod-label-box { width: 103px; height: 42px; position: absolute; background: rgba(217, 217, 217, 0); border: 1px #D9D9D9 solid; }
+.prod-text { position: absolute; text-align: center; font-family: 'Itim'; font-size: 15px; }
+
+/* Posisi Produk Terlaris Beranda (3 Produk, Rata Tengah Simetris) */
+.b1-img { left: 25px; top: 377px; } .b1-box { left: 25px; top: 515px; } .b1-text { left: 25px; top: 518px; width: 103px; }
+.b2-img { left: 146px; top: 377px; } .b2-box { left: 146px; top: 515px; } .b2-text { left: 146px; top: 518px; width: 103px; }
+.b3-img { left: 267px; top: 377px; } .b3-box { left: 267px; top: 516px; } .b3-text { left: 267px; top: 518px; width: 103px; }
+
+/* --- STYLE CSS HALAMAN: PRODUK --- */
+#page-produk { background: #FCEAEA; }
+.page-title-koleksi { width: 207px; height: 46px; left: 94px; top: 62px; position: absolute; color: #B3595A; font-size: 32px; font-family: 'Kaushan Script'; }
+.decor-center-koleksi { left: 167px; top: 108px; position: absolute; font-family: 'Belgrano'; font-size: 15px; }
+.bg-white-grid { width: 370px; height: 636px; left: 12px; top: 139px; position: absolute; background: #FFFDFD; }
+
+.p1-img { left: 24px; top: 177px; } .p1-box { left: 24px; top: 315px; } .p1-text { left: 27px; top: 316px; }
+.p2-img { left: 146px; top: 177px; } .p2-box { left: 146px; top: 315px; } .p2-text { left: 153px; top: 316px; }
+.p3-img { left: 268px; top: 177px; } .p3-box { left: 268px; top: 315px; } .p3-text { left: 288px; top: 316px; }
+.p4-img { left: 24px; top: 374px; } .p4-box { left: 24px; top: 511px; } .p4-text { left: 27px; top: 513px; }
+.p5-img { left: 146px; top: 374px; } .p5-box { left: 146px; top: 512px; } .p5-text { left: 158px; top: 513px; }
+.p6-img { left: 268px; top: 374px; } .p6-box { left: 268px; top: 511px; } .p6-text { left: 271px; top: 515px; }
+.p7-img { left: 24px; top: 571px; } .p7-box { left: 24px; top: 709px; } .p7-text { left: 40px; top: 709px; }
+.p8-img { left: 146px; top: 571px; } .p8-box { left: 146px; top: 709px; } .p8-text { left: 154px; top: 712px; }
+.p9-img { left: 268px; top: 571px; } .p9-box { left: 268px; top: 709px; } .p9-text { left: 276px; top: 710px; }
+
+/* --- STYLE CSS HALAMAN: TENTANG KAMI --- */
+.about-hero-bg { width: 394px; height: 216px; left: 0px; top: 52px; position: absolute; opacity: 0.46; }
+.about-badge { left: 11px; top: 70px; position: absolute; color: #B3595A; font-size: 10px; font-family: 'Poppins'; }
+.about-title { left: 10px; top: 110px; position: absolute; color: #B3595A; font-size: 16px; font-family: 'Playfair Display'; }
+.about-desc { width: 282px; left: 11px; top: 173px; position: absolute; color: black; font-size: 10px; font-family: 'Play'; line-height: 1.3; }
+.about-side-img { width: 110px; height: 154px; left: 275px; top: 47px; position: absolute; }
+.stats-banner { width: 395px; height: 82px; left: 0px; top: 274px; position: absolute; }
+.stats-title { left: 128px; top: 372px; position: absolute; color: black; font-size: 15px; }
+.stats-decor-left { width: 44px; height: 0px; left: 128px; top: 400px; position: absolute; border-top: 1px solid #B3595A; }
+.stats-decor-right { width: 44px; height: 0px; left: 222px; top: 400px; position: absolute; border-top: 1px solid #B3595A; }
+.stats-flower-icon { left: 183px; top: 390px; position: absolute; color: black; font-size: 15px; font-family: 'Belgrano'; }
+.stats-bottom-img { width: 413px; height: 62px; left: -13px; top: 411px; position: absolute; }
+.commit-bg-img { width: 395px; height: 141px; left: 0px; top: 489px; position: absolute; opacity: 0.48; }
+.commit-badge { left: 14px; top: 505px; position: absolute; color: #B3595A; font-size: 10px; font-family: 'Poppins'; }
+.commit-title { left: 10px; top: 521px; position: absolute; color: black; font-size: 26px; font-family: 'Playfair Display'; }
+.commit-desc { width: 336px; left: 10px; top: 552px; position: absolute; color: black; font-size: 13px; font-family: 'Play'; }
+.commit-showcase-img { width: 434px; height: 84px; left: 0px; top: 638px; position: absolute; }
+.about-footer-accent { width: 94px; height: 168px; left: 0px; top: 705px; position: absolute; z-index: 2; }
+.about-footer-box { width: 393px; height: 120px; left: 0px; top: 732px; position: absolute; background: #FDF2F6; }
+.about-footer-t1 { left: 102px; top: 762px; position: absolute; color: black; font-size: 12px; font-family: 'Poppins'; }
+.about-footer-t2 { left: 119px; top: 780px; position: absolute; color: #B3595A; font-size: 20px; font-family: 'Playfair Display'; }
+.about-footer-bar { width: 260px; height: 26px; left: 146px; top: 826px; position: absolute; background: #D97297; border-radius: 80px; }
+
+/* --- STYLE CSS HALAMAN: KONTAK & FOOTER --- */
+.contact-hero-bg { width: 394px; height: 189px; left: -1px; top: 59px; position: absolute; background: #FCEAEA; }
+.contact-badge { left: 19px; top: 71px; position: absolute; color: #B3595A; font-size: 10px; font-family: 'Poppins'; }
+.contact-title { left: 18px; top: 82px; position: absolute; color: #B3595A; font-size: 24px; font-family: 'Playfair Display'; }
+.contact-desc { width: 310px; left: 19px; top: 143px; position: absolute; color: black; font-size: 14px; font-family: 'Play'; }
+.btn-wa-bg { width: 162px; height: 27px; left: 19px; top: 208px; position: absolute; background: #B3595A; border-radius: 6px; cursor: pointer; }
+.btn-wa-icon { width: 17px; height: 17px; left: 26px; top: 212px; position: absolute; pointer-events: none; }
+.btn-wa-text { left: 47px; top: 212px; position: absolute; color: white; font-size: 14px; font-family: 'Play'; cursor: pointer; }
+
+/* Grid Informasi Kartu */
+.info-card { width: 185px; height: 63px; position: absolute; background: white; border: 1px #B3595A solid; }
+.info-icon { width: 41px; height: 41px; position: absolute; }
+.info-title { position: absolute; color: black; font-size: 14px; font-family: 'Alatsi'; }
+.info-detail-1 { position: absolute; color: black; font-size: 12px; font-family: 'Alata'; }
+.info-detail-2 { position: absolute; color: black; font-size: 11px; }
+
+.card-jam { left: 6px; top: 255px; } .icon-jam { left: 11px; top: 265px; } .title-jam { left: 64px; top: 263px; } .desc-jam-1 { left: 64px; top: 280px; } .desc-jam-2 { left: 64px; top: 298px; }
+.card-alamat { left: 200px; top: 254px; } .icon-alamat { width: 36px; height: 41px; left: 208px; top: 266px; } .title-alamat { left: 248px; top: 263px; } .desc-alamat-1 { left: 252px; top: 285px; font-size: 8px; } .desc-alamat-2 { left: 234px; top: 300px; font-size: 8px; }
+.card-telp { left: 6px; top: 323px; } .icon-telp { left: 11px; top: 331px; } .title-telp { left: 64px; top: 333px; } .desc-telp { left: 64px; top: 357px; }
+.card-email { left: 200px; top: 323px; } .icon-email { width: 40px; height: 41px; left: 208px; top: 334px; } .title-email { left: 252px; top: 333px; } .desc-email { left: 252px; top: 355px; }
+
+/* Cara Pembayaran & Pemesanan Row */
+.order-heading { left: 6px; top: 403px; position: absolute; font-size: 16px; font-weight: bold; }
+.order-subheading { left: 6px; top: 427px; position: absolute; font-size: 14px; }
+.order-row-bg { width: 379px; height: 35px; left: 6px; position: absolute; background: #FCEAEA; border-radius: 4px; }
+.order-emoji { position: absolute; font-size: 22px; }
+.order-text { position: absolute; color: black; font-size: 14px; }
+.row-1 { top: 455px; } .emoji-1 { left: 21px; top: 462px; } .text-1 { left: 64px; top: 465px; }
+.row-2 { top: 496px; } .emoji-2 { left: 21px; top: 502px; } .text-2 { left: 64px; top: 504px; }
+.row-3 { top: 537px; } .emoji-3 { left: 21px; top: 543px; } .text-3 { left: 64px; top: 546px; }
+.row-4 { top: 578px; } .emoji-4 { left: 21px; top: 584px; } .text-4 { left: 64px; top: 585px; }
+
+/* Input Promo Field */
+.promo-bg { width: 379px; height: 72px; left: 6px; top: 630px; position: absolute; background: #FCEAEA; }
+.promo-img { width: 91px; height: 72px; left: -1px; top: 629px; position: absolute; }
+.promo-text { left: 85px; top: 637px; position: absolute; color: black; font-size: 13px; font-family: 'Playfair Display'; }
+.input-email-field { width: 150px; height: 23px; left: 103px; top: 665px; position: absolute; background: white; border: none; border-radius: 5px; padding-left: 10px; font-size: 11px; font-family: 'Inter'; }
+.btn-submit-bg { width: 106px; height: 29px; left: 273px; top: 665px; position: absolute; background: #B3595A; border-radius: 5px; cursor: pointer; }
+.btn-submit-text { left: 288px; top: 668px; position: absolute; color: white; font-size: 14px; font-family: 'Jaldi'; cursor: pointer; }
+
+/* Struktur Komponen Footer Area */
+.footer-container { width: 379px; height: 130px; left: 6px; top: 709px; position: absolute; background: rgba(217, 217, 217, 0.16); }
+.footer-logo-img { width: 49px; height: 47px; left: 10px; top: 719px; position: absolute; }
+.footer-brand-title { left: 64px; top: 718px; position: absolute; color: black; font-size: 20px; font-family: 'Berkshire Swash'; line-height: 1.1; }
+.footer-tagline { left: 17px; top: 785px; position: absolute; color: black; font-size: 10px; }
+.footer-menu { left: 192px; top: 719px; position: absolute; color: black; font-size: 10px; line-height: 1.3; }
+.footer-payments { left: 275px; top: 719px; position: absolute; color: black; font-size: 10px; line-height: 1.3; }
+.footer-copyright { left: 67px; top: 842px; position: absolute; color: black; font-size: 10px; width:300px; }
